@@ -78,7 +78,7 @@ object SetsUtilities:
     block: Dot[ENUM] ?=> RESULT
   ): RESULT =
     withDot[ENUM, RESULT](
-      EnumValues[ENUM].toSet
+      EnumValues[ENUM].toSet : Set[ENUM]
     ) {
       block
     }

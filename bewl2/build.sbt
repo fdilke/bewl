@@ -4,7 +4,7 @@ lazy val root = project
     name := "bewl2",
     description := "Experimental version of topos DSL us Scala 3",
     version := "0.1.0",
-    scalaVersion := "3.7.0",
+    scalaVersion := "3.10.1",
     scalacOptions ++= Seq(
         "-explain",
         "-feature"
